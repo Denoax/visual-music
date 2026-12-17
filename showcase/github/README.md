@@ -1,6 +1,8 @@
 # Repository showcase
 
-[The current header](visual-music.svg) takes its colours from the [warm](floor-warm.webp) and [cool](floor-cool.webp) views of the dance floor. Two fields of lights travel in opposite directions past a fixed Fraunces Bold Italic wordmark. The 990 × 352 SVG contains its own paths and motion rules. Reduced motion holds both fields still.
+The [banner](visual-music.gif) uses [the recorded Visual Music flight](https://github.com/Denoax/portfolio/blob/824aa8c8c68a01f8d23db46702bfcfd319c358a8/public/assets/previews/visual-music-worlds001.mp4). The camera travels over the actual LED floor. The title uses [Instrument Sans](../../public/licenses/Instrument-Sans-OFL.txt) from the project.
+
+The edit starts at frame 212 of the 25 fps capture, wraps through the original loop, and uses an eight-frame dissolve into the next pass. A wide crop keeps the horizon and moving foreground visible. The 900 × 320 GIF runs for 3.2 seconds. [Reduced motion](visual-music-still.png) shows its first frame.
 
 ## Earlier footage banner
 
@@ -12,4 +14,4 @@ Exact inputs, outputs and processing: [animated-banner-source.json](animated-ban
 
 The portfolio and [Kona Desktop](https://github.com/Denoax/konata-hyprland-dotfiles) READMEs informed the animated header, centered introduction, real gallery and practical documentation. Their artwork is not copied. The actual gallery stills remain lossless copies of the reviewed scene frames. Original font notice: [Instrument Sans OFL](../../public/licenses/Instrument-Sans-OFL.txt). No model-generated media.
 
-The previous static branded banner/social PNG and source records remain historical documentation assets; the README now uses the vector cover above. Current source provenance: [RELEASE.md](../../RELEASE.md).
+The previous static branded banner/social PNG and source records remain historical documentation assets; the README uses the recorded flight above. Current source provenance: [RELEASE.md](../../RELEASE.md).

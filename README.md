@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="showcase/github/visual-music.svg" alt="Visual Music — waves of amber and blue light" width="100%">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="showcase/github/visual-music-still.png"><img src="showcase/github/visual-music.gif" alt="Visual Music — flying across the moving LED floor" width="100%"></picture>
 
 # Visual Music
 
