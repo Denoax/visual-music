@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="showcase/github/visual-music-loop-poster.webp?v=clean-title">
-  <img src="showcase/github/visual-music-loop.gif?v=clean-title" alt="Visual Music — animated waves across the actual LED floor" width="100%">
-</picture>
+<img src="showcase/github/visual-music.svg" alt="Visual Music — waves of amber and blue light" width="100%">
 
 # Visual Music
 
@@ -16,7 +13,7 @@ Raised waves, luminous grids and a continuous journey through *Around the World 
 
 [**Play Visual Music**](https://denoax.github.io/visual-music/) · [Experience](#the-experience) · [Controls](#controls) · [Run locally](#run-locally) · [Architecture](#architecture) · [Verification](#verification) · [Credits](#credits)
 
-*The banner uses actual scene footage with a short lap edit. Reduced motion selects a still. Source and the Pages build are maintained together in this repository; see [publishing details](PAGES.md).*
+*Source and the Pages build are maintained together in this repository; see [publishing details](PAGES.md).*
 
 </div>
 
@@ -24,7 +21,7 @@ Raised waves, luminous grids and a continuous journey through *Around the World 
 
 The page loads automatically and silently. A small ring stays on screen for at least 3.5 visible seconds and waits longer if recording/analysis/font/shader preparation is still pending, then stops and reveals Play, “click to continue” and Settings. One Continue action unlocks the existing audio context, plays a soft chime and starts the exact recording at sample zero after a 0.8s lead. Fly low over an endless LED floor while physical waves spread from fixed emitters. The sky stays black throughout. After the circular opening, event-born oval, ridge, chevron, crossed and paired-ring formations travel over the same terrain; quiet circular passages return between them. Crest phase moves colour within the existing cohesive palettes. Local chunks trade light as the waves arrive: bulbs genuinely switch off, leaving dark space between coloured grids, chases and held palettes. Soft stars move through the same world.
 
-The banner and gallery below show the approved preceding build. Current held-boost checks are in [`evidence/boost-report`](evidence/boost-report); minimum-duration entry checks are in [`evidence/loader-minimum`](evidence/loader-minimum); [`evidence/ui-loops`](evidence/ui-loops) preserves the preceding complete review.
+The gallery below shows the approved preceding build. Current held-boost checks are in [`evidence/boost-report`](evidence/boost-report); minimum-duration entry checks are in [`evidence/loader-minimum`](evidence/loader-minimum); [`evidence/ui-loops`](evidence/ui-loops) preserves the preceding complete review.
 
 | Cool light | Warm light |
 |:---:|:---:|
@@ -139,7 +136,7 @@ performance remain separate from build, software-browser and digital-audio check
 
 ### Black-sky and wave-colour continuation
 
-Historical wave/floor authority: [source-derived as-built](show/black-sky-wave-colour.as-built.json), [source record](sources/black-sky-wave-colour-source-record.md) and [executor evidence/limits](evidence/black-sky-wave-colour/REVIEW.md). Base flight/camera, exact audio, loading/glass/notes and finite finish are preserved. Only mouse1 attack changes from1.25s to.45s; its cap remains1.2x and release.85s. All geometry and lighting use the same event-birth formations; no scenery or generated assets are added. Gallery/banner footage remains historical. The public Pages deployment remains the preceding release; this is a source-only push.
+Historical wave/floor authority: [source-derived as-built](show/black-sky-wave-colour.as-built.json), [source record](sources/black-sky-wave-colour-source-record.md) and [executor evidence/limits](evidence/black-sky-wave-colour/REVIEW.md). Base flight/camera, exact audio, loading/glass/notes and finite finish are preserved. Only mouse1 attack changes from1.25s to.45s; its cap remains1.2x and release.85s. All geometry and lighting use the same event-birth formations; no scenery or generated assets are added. Gallery footage remains historical. The public Pages deployment remains the preceding release; this is a source-only push.
 
 ### UI loops and held boost
 
